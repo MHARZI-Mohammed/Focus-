@@ -1,0 +1,404 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins',sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+.filter{
+    background-color: rgba(148, 163, 184, 0.237);
+    width: 100%;
+    height: 100vh;
+}
+
+.filterlogin{
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    width: 100%;
+    height: 100vh;
+}
+
+body{
+    background-image: url("./images/img1.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    width: 100%;
+    height: 100vh;
+}
+
+.header{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    background-color: rgba(148, 163, 184, 0.525);
+    position: fixed;
+    z-index: 333;
+}
+
+.img1{
+    width: 100px;
+    height: 40px;
+    border-radius: 6px;
+    box-shadow: 2px #6b7280;
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+
+.list{
+    display: flex;
+}
+
+ul{
+    list-style: none;
+}
+
+ul li{
+    display: inline-block;
+    position: relative;
+}
+
+ul li a{
+    display: block;
+    padding-right:25px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 20px;
+    position: relative;
+    left: 300px;
+    bottom: 10px;
+    color: #334155;
+    padding:  0px 50px;
+    font-weight: 600;
+}
+
+ul li a:hover{
+    color: #000000;
+}
+
+.link{
+    position: relative;
+    left: 1100px;
+    bottom: 60px;
+    text-decoration: none;
+    padding: 10px 20px 10px 20px;
+    background-color: #334155;
+    border-radius: 37px;
+    border: 2px solid white;
+    width: 60px;
+    color: white;
+    font-weight: 600;
+}
+
+.link:hover{
+    color: #000000;
+    background-color: #33415592;
+}
+
+.linkb{
+    position: relative;
+    left: 1000px;
+    bottom: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.linkb:hover{
+    color: #000000;
+}
+
+.linka{
+    position: relative;
+    left: 1000px;
+    top: 20px;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #334155;
+    border-radius: 5px;
+    width: 130px;
+    color: white;
+    font-weight: 600;
+}
+.linka:hover{
+    color: #000000;
+    background-color: #33415592;
+}
+
+.division{
+    display: flex;
+}
+
+.division1{
+    width: auto;
+    height: auto;
+    position: relative;
+    top: 200px;
+}
+
+.title1{
+    font-size: 50px;
+    font-weight: 800;
+    color: #26313f;
+    text-shadow: #6b7280 10px -7px 15px,
+    rgb(101, 128, 148) -5px 15px 12px;
+    position: relative;
+    left: 50px;
+}
+
+.para1{
+    font-size: 25px;
+    font-weight: 700;
+    color: #26313f;
+    text-shadow: #9ca3af 10px -7px 15px,
+    rgb(101, 128, 148) -5px 15px 12px;
+    position: relative;
+    left: 50px;
+    top: 40px;
+}
+
+form{
+    padding: 10px;
+    margin: 10px;
+}
+
+.link1{
+    padding: 15px;
+    padding-top: 5px;
+    text-transform: none;
+}
+
+.titleh3{
+    color: black;
+    font-weight: 700;
+    text-align: center;
+}
+
+.cadr{
+    position: relative;
+    left: 200px;
+    top: 120px;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 90vh;
+}
+
+.box{
+    background: #fdfdfd98;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 25px;
+    border: 2px solid #000000;
+    border-radius: 20px;
+    box-shadow: 0 0 128px 0 rgba(0,0,0,0.1),
+    0 32px 64px -48px rgba(0,0,0,0.5);
+}
+
+.form-box{
+    width: 450px;
+    margin: 0px 10px;
+}
+
+.form-box header{
+    font-size: 25px;
+    font-weight: 600;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #000000;
+    margin-bottom: 10px;
+}
+
+.form-box form .field{
+    display: flex;
+    margin-bottom: 10px;
+    flex-direction: column;
+
+}
+
+.form-box form .input input{
+    height: 40px;
+    width: 100%;
+    font-size: 16px;
+    border-radius: 15px;
+    border: 2px solid #000000;
+    outline: none;
+}
+
+label{
+    font-weight: 500;
+    padding-bottom: 5px;
+    font-size: 15px;
+}
+
+.btn{
+    height: 45px;
+    background: #334155;
+    border: 2px solid #26313f;
+    border-radius: 15px;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all .3s;
+    margin-top: 10px;
+    padding: 0px 10px;
+    letter-spacing: 0.2em;
+}
+
+.btn:hover{
+    opacity: 0.82;
+}
+
+.submit{
+    width: 100%;
+}
+
+.links{
+    color: #000000;
+}
+
+.linkks{
+    text-decoration: none;
+    color: #0284c7;
+}
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.main-box{
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+}
+
+.main-box .top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+footer{
+    background-color: #9ca3afa8;
+}
+
+footer{
+    display: flex;
+    width: 96%;
+    height: 30vh;
+    padding: 10px;
+    border: 1.5px solid black;
+    background-color: #dce1e3;
+    border-radius: 10px;
+    position: relative;
+    left: 15px;
+    margin-bottom: 30px;
+}
+
+.khalfia{
+    width: 100%;
+    height: 170px;
+    background-color: #cbd5e1;
+    border-radius: 10px;
+    padding: 10px 0;
+}
+
+.anwan{
+    position: relative;
+    top: 20px;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    color: #000;
+}
+
+.nass{
+    position: relative;
+    top: 30px;
+    font-weight: 600;
+    text-align: center;
+    color: #000;
+}
+
+.linkq{
+    position: relative;
+    left: 557px;
+    top: 60px;
+    text-decoration: none;
+    padding: 10px 20px 10px 20px;
+    background-color: #334155;
+    border-radius: 37px;
+    border: 2px solid white;
+    width: 60px;
+    color: white;
+    font-weight: 600;
+}
+
+.linkq:hover{
+    color: #000000;
+    background-color: #33415592;
+}
+
+.linkk{
+    position: relative;
+    left: 60px;
+    top: 90px;
+    text-decoration: none;
+    padding: 10px 20px 10px 20px;
+    border-radius: 37px;
+    border: 2px solid #000;
+    background-color: #33415592;
+    width: 150px;
+    color: #000;
+    font-weight: 600;
+}
+
+.linkk:hover{
+    color: #fff;
+    background-color: #334155;
+    border: 2px solid #fff;
+}
+
+.anwann{
+    position: relative;
+    top: 150px;
+    left: 70px;
+    font-weight: 600;
+    color: #000;
+}
+
+span{
+    font-size: 20px;
+    color: #334155;
+    font-weight: 800;
+}
+
+.nasss{
+    position: relative;
+    top: 150px;
+    left: 220px;
+    font-weight: 800;
+    color: #4b5563;
+}
+
+.nassss{
+    position: relative;
+    top: 150px;
+    left: 320px;
+    font-weight: 800;
+    color: #4b5563;
+}
+
+.flot{
+    display: flex;
+}

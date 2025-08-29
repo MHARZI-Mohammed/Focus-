@@ -1,0 +1,200 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins',sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+body{
+    background-color: #94a3b81a;
+    width: 100%;
+    height: auto;
+}
+
+.img1{
+    width: 100px;
+    height: 40px;
+    border-radius: 6px;
+    box-shadow: 2px #6b7280;
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+
+.linka{
+    position: relative;
+    left: 1000px;
+    top: 20px;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #334155;
+    border-radius: 5px;
+    width: 130px;
+    color: white;
+    font-weight: 600;
+}
+
+.linka:hover{
+    color: #000000;
+    background-color: #33415592;
+}
+
+.box{
+    width: 96%;
+    height: 100vh;
+    padding: 10px;
+    border: 1.5px solid black;
+    border-radius: 10px;
+    background-color: #fff;
+    position: relative;
+    top: 40px;
+    left: 15px;
+}
+
+.linkac{
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #334155;
+    border-radius: 5px;
+    width: 100px;
+    color: white;
+    font-weight: 600;
+    position: relative;
+    top: 60px;
+    right: 220px;
+}
+
+.linkac:hover{
+    color: #000000;
+    background-color: #33415592;
+}
+
+.drift{
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.onwan{
+    position: relative;
+    left: 50px;
+    font-weight: 700;
+}
+
+footer{
+    background-color: #9ca3afa8;
+}
+
+footer{
+    display: flex;
+    width: 96%;
+    height: 50vh;
+    padding: 10px;
+    border: 1.5px solid black;
+    background-color: #dce1e3;
+    border-radius: 10px;
+    position: relative;
+    left: 15px;
+    top: 50px;
+    margin-bottom: 30px;
+}
+
+.khalfia{
+    width: 100%;
+    height: 170px;
+    background-color: #cbd5e1;
+    border-radius: 10px;
+    padding: 10px 0;
+}
+
+.anwan{
+    position: relative;
+    top: 20px;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    color: #000;
+}
+
+.nass{
+    position: relative;
+    top: 30px;
+    font-weight: 600;
+    text-align: center;
+    color: #000;
+}
+
+.linkq{
+    position: relative;
+    left: 557px;
+    top: 60px;
+    text-decoration: none;
+    padding: 10px 20px 10px 20px;
+    background-color: #334155;
+    border-radius: 37px;
+    border: 2px solid white;
+    width: 60px;
+    color: white;
+    font-weight: 600;
+}
+
+.linkq:hover{
+    color: #000000;
+    background-color: #33415592;
+}
+
+.linkk{
+    position: relative;
+    left: 60px;
+    top: 90px;
+    text-decoration: none;
+    padding: 10px 20px 10px 20px;
+    border-radius: 37px;
+    border: 2px solid #000;
+    background-color: #33415592;
+    width: 150px;
+    color: #000;
+    font-weight: 600;
+}
+
+.linkk:hover{
+    color: #fff;
+    background-color: #334155;
+    border: 2px solid #fff;
+}
+
+.anwann{
+    position: relative;
+    top: 150px;
+    left: 70px;
+    font-weight: 600;
+    color: #000;
+}
+
+span{
+    font-size: 20px;
+    color: #334155;
+    font-weight: 800;
+}
+
+.nasss{
+    position: relative;
+    top: 150px;
+    left: 220px;
+    font-weight: 800;
+    color: #4b5563;
+}
+
+.nassss{
+    position: relative;
+    top: 150px;
+    left: 320px;
+    font-weight: 800;
+    color: #4b5563;
+}
+
+.flot{
+    display: flex;
+}
